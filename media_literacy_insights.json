@@ -1,0 +1,37 @@
+[
+  {
+    "type": "framing_bias",
+    "severity": "high",
+    "finding": "Science news shows strong optimism bias: 25 progress-framed vs 7 risk-framed articles",
+    "impact": "May create unrealistic expectations about scientific breakthroughs",
+    "recommendation": "Readers should seek balanced coverage that includes limitations and risks"
+  },
+  {
+    "type": "source_credibility",
+    "severity": "medium",
+    "finding": "Most emotionally charged: AI News (bias score: 0.10). Most objective: Tech News (0.00)",
+    "impact": "Different sources use different emotional intensity in reporting",
+    "recommendation": "For balanced view, compare AI News with Tech News"
+  },
+  {
+    "type": "hidden_assumptions",
+    "severity": "medium",
+    "finding": "37 articles (74.0%) contain detectable ideological assumptions. Most common: progress_is_inevitab",
+    "impact": "Underlying worldviews may shape how science is presented",
+    "recommendation": "Question the implicit assumptions in science reporting"
+  },
+  {
+    "type": "topic_framing",
+    "severity": "low",
+    "finding": "Physics coverage is 86% progress-framed",
+    "impact": "Limited perspective diversity in physics reporting",
+    "recommendation": "Seek alternative framings when reading about physics"
+  },
+  {
+    "type": "topic_framing",
+    "severity": "low",
+    "finding": "Chemistry coverage is 83% progress-framed",
+    "impact": "Limited perspective diversity in chemistry reporting",
+    "recommendation": "Seek alternative framings when reading about chemistry"
+  }
+]
